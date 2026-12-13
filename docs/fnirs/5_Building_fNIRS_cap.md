@@ -10,7 +10,7 @@ nav_order: 5
 Decide your brain ROIs (regions of interest) and finalize the montage design in **NIRSite** before building the physical fNIRS cap. Please see guide [**Cap Montage Design**](https://twilat-lab.github.io/T-Lab2026/docs/fnirs/cap_montage_design.html)
 
 > **Note:**
-> - Standard source–detector distance: **~2–3 cm for children/infants**, ~3–4 cm for adults
+> Standard source–detector distance: **~2–3 cm for children/infants**, ~3–4 cm for adults
 ---
 
 ## 2. Map Alignment: NIRSite vs. Physical Cap
