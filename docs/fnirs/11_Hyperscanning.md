@@ -16,7 +16,7 @@ Prepare and populate **two separate caps**:
 | Child | ~52 cm |
 | Parent | ~56 cm |
 
-See [Building the fNIRS Cap](./Building-the-fNIRS-Cap) and [Populating the fNIRS Cap](./Populating-the-fNIRS-Cap) for the build process — do this for both caps in advance.
+See [Building the fNIRS Cap](https://twilat-lab.github.io/T-Lab2026/docs/fnirs/5_Building_fNIRS_cap.html) and [Populating the fNIRS Cap](https://twilat-lab.github.io/T-Lab2026/docs/fnirs/7_Populating_cap.html) for the build process — do this for both caps in advance.
 
 ---
 
