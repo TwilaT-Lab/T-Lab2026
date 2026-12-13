@@ -50,5 +50,3 @@ Ambient/IR light can interfere with signal quality (raises dark noise). Options:
 ## 5. Final Check
 - All optodes physically match grommet labels **and** the montage loaded in Aurora/NIRSite — a mismatch causes genuinely poor signal (wrong source–detector pairs), not just mislabeled data.
 - No fabric caught in any grommet groove (this jams the spring mechanism and decouples the optode from the scalp).
-
-Next: [Participant Preparation](./Participant-Preparation)
