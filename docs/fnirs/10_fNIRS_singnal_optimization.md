@@ -75,5 +75,3 @@ Before moving to recording, preview the live signal:
 ## 5. Before Proceeding to Recording
 - [ ] All ROI channels ideally green
 - [ ] Physical signal visible
-
-Next: [fNIRS Recording](./fNIRS-Recording)
