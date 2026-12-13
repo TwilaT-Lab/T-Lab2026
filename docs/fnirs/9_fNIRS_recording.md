@@ -47,7 +47,7 @@ Full troubleshooting reference: [fNIRS Signal Optimization](./fNIRS-Signal-Optim
 1. Enter recording mode (button shown in Aurora's main interface).
 2. **Start** with the circle button; **Stop** with the stop button.
 3. Record a few seconds of **baseline** before starting the stimulus script.
-4. Start the PsychoPy/stimulus script so triggers begin streaming (see [PsychoPy Setup](./PsychoPy-Setup)).
+4. Start the PsychoPy/stimulus script so triggers begin streaming (see [Tigger Design](./Tigger_Design)).
 
 ---
 
