@@ -27,7 +27,7 @@ nav_order: 9
 
 ## Participant Setup
 1. Briefly introduce the fNIRS and experiment setup and have the participant sit comfortably
-2. Place the populated cap (see [Participant Preparation](https://twilat-lab.github.io/T-Lab2026/docs/fnirs/6_head_measuring_and_cap_fitting.html) for full fitting steps)
+2. Place the populated cap (see [Cap Fitting](https://twilat-lab.github.io/T-Lab2026/docs/fnirs/6_head_measuring_and_cap_fitting.html) for full fitting steps)
 3. Glasses off during cap placement, can be worn again afterward. Long hair down before placement.
 
 ---
@@ -39,7 +39,7 @@ nav_order: 9
 3. **Stop continuous/loop optimization mode before recording** (click the stop button next to the loop icon).
 4. Confirm a clear heartbeat-frequency oscillation (~0.8–2 Hz) is visible in the raw trace.
 
-Full troubleshooting reference: [fNIRS Signal Optimization](./fNIRS-Signal-Optimization)
+Full troubleshooting reference: [fNIRS Signal Optimization](https://twilat-lab.github.io/T-Lab2026/docs/fnirs/10_fNIRS_singnal_optimization.html)
 
 ---
 
@@ -47,7 +47,7 @@ Full troubleshooting reference: [fNIRS Signal Optimization](./fNIRS-Signal-Optim
 1. Enter recording mode (button shown in Aurora's main interface).
 2. **Start** with the circle button; **Stop** with the stop button.
 3. Record a few seconds of **baseline** before starting the stimulus script.
-4. Start the PsychoPy/stimulus script so triggers begin streaming (see [Tigger Design](./Tigger_Design)).
+4. Start the PsychoPy/stimulus script so triggers begin streaming (see [Tigger Design](https://twilat-lab.github.io/T-Lab2026/docs/fnirs/3_trigger_design.html).
 
 ---
 
